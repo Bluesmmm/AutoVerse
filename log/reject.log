@@ -1,0 +1,6 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/data3/liuxinyu/projects/AutoVerse/train/reject_infer.py", line 2, in <module>
+    app = FastAPI()
+          ^^^^^^^
+NameError: name 'FastAPI' is not defined
